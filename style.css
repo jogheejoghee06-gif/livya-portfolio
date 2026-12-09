@@ -153,10 +153,10 @@ footer {
     }
 }
 .profile-photo {
-    width: 120px;
+    display: block;
+    width: 120px !important;
+    max-width: 120px;
     height: auto;
     object-fit: contain;
-    border: none;
-    border-radius: 0;
-    margin-bottom: 0;
+    margin: 0 auto;
 }
