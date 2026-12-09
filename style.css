@@ -154,8 +154,8 @@ footer {
 }
 .profile-photo {
     display: block;
-    width: 120px !important;
-    max-width: 120px;
+    width: 160px !important;
+    max-width: 160px;
     height: auto;
     object-fit: contain;
     margin: 0 auto;
